@@ -65,6 +65,17 @@ bigdata_sys/
 |   |   |           ├── 4_2_pyspark_db.py
 |   |   |           └── 4_6_pyspark_mapreduce.py
 |   |   |
+|   |   └── RA4/
+|   |   |   └── lesson_05/
+|   |   |       └── data/
+|   |   |       |   ├── Iris.csv
+|   |   |       |   ├── iris.data
+|   |   |       |   └── ventas_con_problemas.csv 
+|   |   |       |
+|   |   |       ├── notebooks/
+|   |   |       |
+|   |   |       └── scripts/
+|   |   |
 |   |   ├── reports/ [.gitignore]
 |   |   └── temp/
 |   | 
