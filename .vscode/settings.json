@@ -1,4 +1,5 @@
 {
   "extension.bracket_char": true,
-  "extension.comma_location": true
+  "extension.comma_location": true,
+  "workbench.editorLargeFileConfirmation": 150
 }
