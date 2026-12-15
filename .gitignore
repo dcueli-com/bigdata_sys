@@ -211,6 +211,7 @@ __marimo__/
 # src/activities/**/data/
 src/activities/RA1/lesson_01/data/la_core_web_md-3.9.5-py3-none-any.whl
 src/activities/RA3/lesson_04/data/
+src/activities/RA4/lesson_05/data/nasa-jpl-asteroid*.*
 # Folder for temporary or helpers files
 src/**/temp/
 
